@@ -1,0 +1,37 @@
+{
+  "name": "diff-desk",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Diff Desk: compare text, code, JSON, PDF and Word files. Runs entirely in your browser.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 8102 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 8102 --strictPort",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.worker.json && tsc -p tsconfig.node.json",
+    "lint": "eslint .",
+    "check": "npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "diff": "8.0.2",
+    "mammoth": "1.9.0",
+    "pdfjs-dist": "4.10.38",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@types/node": "22.20.7",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.7",
+    "@vitejs/plugin-react": "5.2.0",
+    "eslint": "10.13.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.71.1",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}

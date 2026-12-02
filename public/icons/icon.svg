@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Diff Desk">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a8dff"/>
+      <stop offset="1" stop-color="#0060df"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="84" y="104" width="160" height="304" rx="24" fill="#ffffff"/>
+  <rect x="268" y="104" width="160" height="304" rx="24" fill="#ffffff"/>
+  <rect x="108" y="140" width="112" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="108" y="190" width="112" height="22" rx="8" fill="#ff6b6b"/>
+  <rect x="108" y="240" width="84" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="108" y="290" width="112" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="108" y="340" width="70" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="292" y="140" width="112" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="292" y="190" width="112" height="22" rx="8" fill="#34c759"/>
+  <rect x="292" y="240" width="84" height="22" rx="8" fill="#c7d2e0"/>
+  <rect x="292" y="290" width="96" height="22" rx="8" fill="#34c759"/>
+  <rect x="292" y="340" width="112" height="22" rx="8" fill="#c7d2e0"/>
+</svg>
